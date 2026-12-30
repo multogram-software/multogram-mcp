@@ -182,6 +182,8 @@ Open Multogram, sign in, and ask the AI to call `get_access_status`. It says exa
 <summary><b>Does it work on macOS or Linux?</b></summary>
 
 The app runs on Windows. The AI client has to run on the same computer, under the same Windows user.
+
+Just need your chats on a Mac or Linux? [Multogram Messenger](https://github.com/multogram-software/multogram-messenger) opens several Telegram accounts in one window there too.
 </details>
 
 <details>
@@ -194,6 +196,8 @@ Yes. Telegram limits accounts that act too fast or write to people who did not a
 <summary><b>Is Multogram open source?</b></summary>
 
 This repository is: the plugin, the skills and the examples are under MIT. The Multogram app and its `mcp.exe` are proprietary and come with the app.
+
+Our messenger is open too: see [Multogram Messenger](https://github.com/multogram-software/multogram-messenger).
 </details>
 
 ## What's inside

@@ -132,6 +132,8 @@ claude mcp add multogram -- "C:\Program Files\Multogram\mcp\mcp.exe"
 <summary><b>Работает ли на macOS и Linux?</b></summary>
 
 Программа работает на Windows. ИИ-клиент должен быть запущен на том же компьютере и под тем же пользователем Windows.
+
+Нужны только чаты на Mac или Linux? [Multogram Messenger](https://github.com/multogram-software/multogram-messenger) и там открывает несколько аккаунтов Telegram в одном окне.
 </details>
 
 <details>
@@ -144,6 +146,8 @@ claude mcp add multogram -- "C:\Program Files\Multogram\mcp\mcp.exe"
 <summary><b>Открыт ли код Multogram?</b></summary>
 
 Открыт этот репозиторий: плагин, скиллы и примеры под лицензией MIT. Сама программа и её `mcp.exe` — закрытые, они устанавливаются вместе с Multogram.
+
+Открыт и наш мессенджер: [Multogram Messenger](https://github.com/multogram-software/multogram-messenger).
 </details>
 
 ## Что внутри

@@ -68,9 +68,10 @@ for (const file of markdown) {
 // One repository address everywhere, so moving it cannot leave a stale one.
 const repository = plugin.repository.replace('https://github.com/', '');
 const owner = repository.split('/')[0];
+const known = [repository, `${owner}/multogram-messenger`];
 for (const file of all.filter((name) => /\.(md|json|yml|toml)$/.test(name))) {
   for (const [, found] of read(file).matchAll(/github\.com\/([\w.-]+\/[\w.-]+)/g)) {
-    if (found.replace(/\.git$/, '') !== repository) problems.push(`${file}: another repository ${found}`);
+    if (!known.includes(found.replace(/\.git$/, ''))) problems.push(`${file}: another repository ${found}`);
   }
   for (const [, found] of read(file).matchAll(/marketplace add ([\w.-]+\/[\w.-]+)/g)) {
     if (found !== repository) problems.push(`${file}: another marketplace ${found}`);
