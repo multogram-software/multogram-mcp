@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "multogram": {
+      "command": "${user_config.mcp_path}",
+      "args": []
+    }
+  }
+}

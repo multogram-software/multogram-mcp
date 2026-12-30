@@ -1,0 +1,25 @@
+{
+  "name": "multogram",
+  "displayName": "Multogram",
+  "version": "1.0.0",
+  "description": "Run your Multogram desktop app from Claude Code: accounts, proxies, tasks, logs and modules in plain words. Changes wait for your approval inside Multogram.",
+  "author": {
+    "name": "Multogram",
+    "url": "https://multogram.com"
+  },
+  "homepage": "https://multogram.com/en/docs/mcp",
+  "repository": "https://github.com/multogram-software/multogram-mcp",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://multogram.com/en/docs/mcp",
+  "supportUrl": "https://multogram.com/en/docs/support",
+  "keywords": ["multogram", "telegram", "mcp", "mcp-server", "telegram-mcp", "multi-account", "automation", "windows"],
+  "userConfig": {
+    "mcp_path": {
+      "type": "file",
+      "title": "Path to mcp.exe",
+      "description": "The MCP server that comes with Multogram. Keep the default unless you installed Multogram into another folder.",
+      "default": "C:/Program Files/Multogram/mcp/mcp.exe"
+    }
+  }
+}

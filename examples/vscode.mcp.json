@@ -1,0 +1,5 @@
+{
+  "servers": {
+    "multogram": { "type": "stdio", "command": "C:/Program Files/Multogram/mcp/mcp.exe" }
+  }
+}

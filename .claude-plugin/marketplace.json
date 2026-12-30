@@ -1,0 +1,13 @@
+{
+  "name": "multogram",
+  "description": "Multogram plugin for Claude Code",
+  "owner": { "name": "Multogram", "url": "https://multogram.com" },
+  "plugins": [
+    {
+      "name": "multogram",
+      "source": "./",
+      "description": "Run your Multogram desktop app from Claude Code: MCP connection and skills.",
+      "category": "productivity"
+    }
+  ]
+}
